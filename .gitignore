@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+.DS_Store
+*.log
+.vercel
+
+# Original studio files stay on disk; the site uses copies in public/media
+IMG_*.JPG
+IMG_*.PNG
+IMG_*.MP4
+tiktok_*.mp4
+dagi ceo.PNG
+tsconfig.tsbuildinfo
