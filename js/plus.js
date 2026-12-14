@@ -1,6 +1,15 @@
 (function () {
   const PAGE = document.body.dataset.page || "home";
   const YEAR = new Date().getFullYear();
+  const ON_GITHUB = /\.github\.io$/.test(location.hostname);
+  const MEDIA_ROOT = ON_GITHUB
+    ? "https://media.githubusercontent.com/media/dagmawi-lencho/plus-production/main/"
+    : "";
+
+  function media(path) {
+    if (!path || path.startsWith("http")) return path || "";
+    return MEDIA_ROOT + path;
+  }
 
   const logo = (size) => `
     <a class="logo ${size || ""}" href="index.html" aria-label="PLUS PRODUCTION, home">
@@ -263,6 +272,23 @@
     });
   }
 
+  function githubMedia() {
+    if (!ON_GITHUB) return;
+    work.forEach((item) => {
+      item.src = media(item.src);
+      if (item.poster) item.poster = media(item.poster);
+    });
+    document.querySelectorAll("[src],[poster]").forEach((el) => {
+      ["src", "poster"].forEach((attr) => {
+        const value = el.getAttribute(attr);
+        if (value && value.startsWith("public/media/")) el.setAttribute(attr, media(value));
+      });
+    });
+    const still = document.querySelector(".hero-still");
+    if (still) still.style.backgroundImage = `url("${media("public/media/fashion-01.jpg")}")`;
+  }
+
+  githubMedia();
   chrome();
   headerState();
   portfolio();
