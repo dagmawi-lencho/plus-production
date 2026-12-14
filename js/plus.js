@@ -72,9 +72,9 @@
              <p class="foot-label">Services</p>
              <ul class="foot-links">
                <li><a href="services.html#photography">Photography</a></li>
-               <li><a href="services.html#commercial-video">Commercial Video</a></li>
-               <li><a href="services.html#social-media">Social Media Content</a></li>
-               <li><a href="services.html#branding">Branding</a></li>
+               <li><a href="services.html#commercial-video">Campaign Films</a></li>
+               <li><a href="services.html#lip-sync">Lip-Sync</a></li>
+               <li><a href="services.html#branding">Identity</a></li>
                <li><a href="services.html">All services</a></li>
              </ul>
            </div>

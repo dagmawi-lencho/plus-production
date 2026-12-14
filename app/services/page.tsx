@@ -4,7 +4,7 @@ import { PageHeader, ServiceList } from "@/components/sections";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Commercial video, corporate films, TV commercials, photography, drone, social content, design, branding, motion graphics, events, and live streaming.",
+    "Campaign films, company stories, broadcast spots, photography, lip-sync video, social films, design, identity, motion, product stills, events, and live coverage.",
   alternates: { canonical: "/services" },
 };
 

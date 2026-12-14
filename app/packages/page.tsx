@@ -6,7 +6,7 @@ import { PageHeader, TermsList } from "@/components/sections";
 export const metadata: Metadata = {
   title: "Packages",
   description:
-    "Monthly production packages from ETB 30,000 to ETB 180,000. Starter, Business, Corporate, and Premium.",
+    "Lip-sync video packages in Ethiopian Birr. One video ETB 15,000. Ermja 120,000. Guzo 180,000. Kefta 240,000. Events 250,000–300,000.",
   alternates: { canonical: "/packages" },
 };
 

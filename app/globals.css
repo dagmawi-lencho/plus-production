@@ -547,7 +547,7 @@ h1, h2, .logo-word {
 /* Packages */
 .package-sheet {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   border-top: 1px solid var(--line);
   border-left: 1px solid var(--line);
 }

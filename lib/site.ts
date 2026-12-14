@@ -75,87 +75,72 @@ export type Service = {
 export const services: Service[] = [
   {
     id: "commercial-video",
-    title: "Commercial Video Production",
+    title: "Campaign Films",
     summary:
-      "Campaign films shaped for broadcast, digital, and brand platforms, from the first concept through the final grade.",
+      "A film with a job to do. Concept, shoot, grade, and a cut that can run on a brand’s own platforms.",
   },
   {
     id: "corporate-films",
-    title: "Corporate Films",
+    title: "Company Stories",
     summary:
-      "Clear, confident films for companies: brand stories, profile pieces, and internal communications.",
+      "Profile films and internal pieces that sound like the company, not like a template.",
   },
   {
     id: "tv-commercials",
-    title: "TV Commercials",
-    summary:
-      "Spots built for television and connected screens, with disciplined production and finishing.",
+    title: "Broadcast Spots",
+    summary: "Commercials finished for television and the screens that sit beside it.",
   },
   {
     id: "photography",
     title: "Photography",
-    summary:
-      "Studio and location photography for campaigns, portraits, and brand imagery.",
-    still: {
-      src: "/media/fashion-01.jpg",
-      alt: "Studio fashion portrait in a black embroidered dress and wide-brim hat.",
-    },
+    summary: "Portraits and campaign stills, lit in the studio or held on location.",
   },
   {
-    id: "drone",
-    title: "Drone Videography",
+    id: "lip-sync",
+    title: "Lip-Sync",
     summary:
-      "Aerial coverage for films, properties, and events when the brief calls for scale.",
+      "Performance videos locked to the vocal. The picture follows the voice, line for line.",
   },
   {
     id: "social-media",
-    title: "Social Media Content",
+    title: "Social Films",
     summary:
-      "Short-form video and stills planned for the platforms where a brand actually shows up.",
-    still: {
-      src: "/media/fashion-07.jpg",
-      alt: "Studio fashion portrait in a yellow and sand striped dress.",
-    },
+      "Short films planned for the feed, shot as a series instead of resized afterthoughts.",
   },
   {
     id: "graphic-design",
-    title: "Graphic Design",
-    summary:
-      "Posters, campaign frames, and social graphics that hold a consistent visual line.",
+    title: "Graphics",
+    summary: "Posters, covers, and campaign frames that belong on the same visual line.",
   },
   {
     id: "branding",
-    title: "Branding",
-    summary:
-      "Visual identity systems: marks, color, type, and the rules that keep a brand coherent.",
+    title: "Identity",
+    summary: "The mark, the palette, the type, and the rules that keep a brand from drifting.",
   },
   {
     id: "motion-graphics",
-    title: "Motion Graphics",
-    summary:
-      "Titles, explainers, and graphic sequences cut to picture and sound.",
+    title: "Motion",
+    summary: "Titles, explainers, and graphic sequences timed to the picture and the track.",
   },
   {
     id: "product-photography",
-    title: "Product Photography",
-    summary:
-      "Still images that present products with precise light, styling, and detail.",
+    title: "Product Stills",
+    summary: "Objects photographed for light, material, and detail.",
   },
   {
     id: "event-coverage",
-    title: "Event Coverage",
+    title: "Events",
     summary:
-      "Photography and video of launches, gatherings, and corporate events.",
+      "Launches and gatherings, covered from the room to the cut. Event production is quoted from ETB 250,000 to ETB 300,000.",
   },
   {
     id: "live-streaming",
-    title: "Live Streaming",
-    summary:
-      "Live broadcast coverage for events that need to reach an audience in the moment.",
+    title: "Live",
+    summary: "The room, broadcast while it is still happening.",
   },
 ];
 
-export type PackageId = "starter" | "business" | "corporate" | "premium";
+export type PackageId = "ermja" | "guzo" | "kefta";
 
 export type Package = {
   id: PackageId;
@@ -168,59 +153,47 @@ export type Package = {
 
 export const packages: Package[] = [
   {
-    id: "starter",
-    name: "Starter",
-    price: 30000,
-    cta: "Choose Starter",
-    features: [
-      "4 Short Videos",
-      "12 Social Media Posts",
-      "Basic Graphic Design",
-      "Caption Writing",
-      "Monthly Content Calendar",
-    ],
-  },
-  {
-    id: "business",
-    name: "Business",
-    price: 60000,
-    cta: "Choose Business",
-    features: [
-      "8 Premium Videos",
-      "Professional Photography",
-      "Graphic Design",
-      "Copywriting",
-      "Social Media Scheduling",
-      "Monthly Strategy Meeting",
-    ],
-  },
-  {
-    id: "corporate",
-    name: "Corporate",
+    id: "ermja",
+    name: "Ermja",
     price: 120000,
-    cta: "Choose Corporate",
+    cta: "Choose Ermja",
+    features: [
+      "8 lip-sync videos",
+      "Script writing",
+      "Shot with professional camera and lighting",
+      "1 Meta ad",
+    ],
+  },
+  {
+    id: "guzo",
+    name: "Guzo",
+    price: 180000,
+    cta: "Choose Guzo",
     emphasis: true,
     features: [
-      "12 Premium Videos",
-      "Commercial Production",
-      "Motion Graphics",
-      "Drone Coverage",
-      "Full Brand Management",
-      "Analytics Report",
+      "12 lip-sync videos",
+      "4 post designs",
+      "Script writing",
+      "Professional host",
+      "Shot with professional camera and lighting",
+      "Unlimited photoshoots",
+      "2 Meta ads",
     ],
   },
   {
-    id: "premium",
-    name: "Premium",
-    price: 180000,
-    cta: "Choose Premium",
+    id: "kefta",
+    name: "Kefta",
+    price: 240000,
+    cta: "Choose Kefta",
     features: [
-      "Unlimited Creative Support",
-      "Full Social Media Management",
-      "TV Commercial Production",
-      "Dedicated Production Team",
-      "Weekly Content Creation",
-      "Growth Strategy",
+      "16 lip-sync videos",
+      "10 post designs",
+      "Rebranding",
+      "Professional host",
+      "Shot with professional camera and lighting",
+      "Sales funnel structure",
+      "Unlimited photoshoots",
+      "Unlimited Meta ads",
     ],
   },
 ];
