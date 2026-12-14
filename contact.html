@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — PLUS PRODUCTION</title>
+  <meta name="description" content="Start a project with PLUS PRODUCTION in Addis Ababa. Call +251 97 345 9123 or send an inquiry on WhatsApp.">
+  <link rel="icon" href="public/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/plus.css">
+</head>
+<body data-page="contact">
+  <main id="content" class="page">
+    <section class="band" style="padding-top:0">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="kicker">Contact</p>
+          <h1 class="display">Let’s create something extraordinary.</h1>
+          <p class="lede">Have a story to tell? Tell us what you want to make.</p>
+          <ul class="facts">
+            <li><span>Studio</span><strong>PLUS PRODUCTION</strong></li>
+            <li><span>Location</span><strong>Addis Ababa, Ethiopia</strong></li>
+            <li><span>Phone</span><a href="tel:+251973459123">+251 97 345 9123</a></li>
+            <li><span>WhatsApp</span><a href="https://wa.me/251973459123" target="_blank" rel="noreferrer">Message the studio</a></li>
+          </ul>
+        </div>
+        <form class="form" id="inquiry" novalidate>
+          <div class="fields">
+            <label class="field"><span>Full name <i>*</i></span><input name="name" autocomplete="name"></label>
+            <label class="field"><span>Company</span><input name="company" autocomplete="organization"></label>
+            <label class="field"><span>Phone <i>*</i></span><input name="phone" type="tel" autocomplete="tel"></label>
+            <label class="field"><span>Email <i>*</i></span><input name="email" type="email" autocomplete="email"></label>
+            <label class="field"><span>Service required</span>
+              <select name="service">
+                <option value="">Select a service</option>
+                <option value="commercial-video">Commercial Video Production</option>
+                <option value="corporate-films">Corporate Films</option>
+                <option value="tv-commercials">TV Commercials</option>
+                <option value="photography">Photography</option>
+                <option value="drone">Drone Videography</option>
+                <option value="social-media">Social Media Content</option>
+                <option value="graphic-design">Graphic Design</option>
+                <option value="branding">Branding</option>
+                <option value="motion-graphics">Motion Graphics</option>
+                <option value="product-photography">Product Photography</option>
+                <option value="event-coverage">Event Coverage</option>
+                <option value="live-streaming">Live Streaming</option>
+              </select>
+            </label>
+            <label class="field"><span>Preferred package</span>
+              <select name="packageId">
+                <option value="">Not decided yet</option>
+                <option value="starter">Starter — ETB 30,000</option>
+                <option value="business">Business — ETB 60,000</option>
+                <option value="corporate">Corporate — ETB 120,000</option>
+                <option value="premium">Premium — ETB 180,000</option>
+              </select>
+            </label>
+            <label class="field wide"><span>Project budget</span><input name="budget" placeholder="ETB"></label>
+            <label class="field wide"><span>Project description</span><textarea name="details" rows="6"></textarea></label>
+          </div>
+          <p class="note">Sending opens WhatsApp with your details addressed to +251 97 345 9123. PLUS PRODUCTION receives the inquiry when you send that message.</p>
+          <button class="btn btn-lime" type="submit">Send inquiry</button>
+          <div class="status" hidden>
+            <p></p>
+            <p><a data-wa href="https://wa.me/251973459123" target="_blank" rel="noreferrer">Open WhatsApp</a><button type="button" data-copy>Copy inquiry</button></p>
+          </div>
+        </form>
+      </div>
+    </section>
+    <section class="band" style="padding-top:0">
+      <div class="wrap">
+        <h2 class="display">Terms &amp; conditions</h2>
+        <ol class="terms">
+          <li>50% advance payment before project starts.</li>
+          <li>Remaining balance before final delivery.</li>
+          <li>One free revision; additional revisions charged separately.</li>
+          <li>Raw footage is not included unless agreed in writing.</li>
+          <li>Travel and accommodation costs, if required, are billed separately.</li>
+          <li>Delivery timelines begin after all required materials are received.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+  <script src="js/plus.js"></script>
+</body>
+</html>

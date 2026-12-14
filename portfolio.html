@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio — PLUS PRODUCTION</title>
+  <meta name="description" content="Selected films and photographs from the PLUS PRODUCTION archive in Addis Ababa.">
+  <link rel="icon" href="public/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/plus.css">
+</head>
+<body data-page="portfolio">
+  <main id="content" class="page">
+    <div class="wrap">
+      <header class="page-hero">
+        <p class="kicker">Portfolio</p>
+        <h1 class="display">Selected work.<br>Creativity in every frame.</h1>
+        <p class="lede">Films and photographs from the PLUS PRODUCTION archive.</p>
+      </header>
+      <div class="filters" id="filters" role="tablist" aria-label="Filter work by category"></div>
+      <p class="empty" id="empty" hidden>No pieces in this category yet. The archive is updated as new work is delivered.</p>
+      <ul class="archive" id="archive"></ul>
+    </div>
+  </main>
+  <dialog class="lightbox" id="lightbox" aria-label="Project">
+    <div class="lightbox-inner">
+      <button type="button" class="lightbox-close">Close</button>
+      <div class="lb-media"></div>
+      <div class="lb-copy"></div>
+    </div>
+  </dialog>
+  <script src="js/plus.js"></script>
+</body>
+</html>
