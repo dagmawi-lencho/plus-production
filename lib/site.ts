@@ -437,6 +437,8 @@ export const portfolioCategories = [
   "Beauty",
   "Events",
   "Commercials",
+  "Lip-sync",
+  "Testimonials",
   "Hotels",
 ] as const;
 
@@ -484,7 +486,7 @@ function still(
  * Films are compressed to 720p H.264 for the web.
  */
 export const portfolio: PortfolioItem[] = [
-  film({ id: "plus-film", title: "PLUS PRODUCTION Film", category: "Commercials", src: "/media/reel-plus.mp4", poster: "/media/reel-plus.jpg", alt: "PLUS PRODUCTION studio film.", source: "plus production.mp4" }),
+  film({ id: "plus-film", title: "PLUS PRODUCTION Film", category: "Testimonials", src: "/media/reel-plus.mp4", poster: "/media/reel-plus.jpg", alt: "PLUS PRODUCTION studio film.", source: "plus production.mp4" }),
   film({ id: "beauty-film-01", title: "Beauty Film 01", category: "Beauty", src: "/media/reel-4160.mp4", poster: "/media/reel-4160.jpg", alt: "Hair styling film.", source: "IMG_4160.MP4" }),
   film({ id: "event-film-01", title: "Event Film 01", category: "Events", src: "/media/reel-0686.mp4", poster: "/media/reel-0686.jpg", alt: "Live band at a night event.", source: "IMG_0686.MOV" }),
   film({ id: "fashion-film-03", title: "Fashion Film 03", category: "Fashion", src: "/media/film-06.mp4", poster: "/media/poster-fashion-03.jpg", alt: "Studio fashion film.", source: "tiktok_veronicaadane_7482746977239747846.mp4" }),
@@ -516,12 +518,12 @@ export const portfolio: PortfolioItem[] = [
   still({ id: "fashion-06", title: "Featured Fashion 06", category: "Fashion", src: "/media/fashion-06.jpg", alt: "Studio fashion portrait in an olive and rust knit set.", source: "IMG_1661.JPG" }),
   still({ id: "fashion-07", title: "Featured Fashion 07", category: "Fashion", src: "/media/fashion-07.jpg", alt: "Studio fashion portrait in a yellow and sand striped dress.", source: "IMG_1668.JPG" }),
   still({ id: "fashion-08", title: "Featured Fashion 08", category: "Fashion", src: "/media/fashion-08.jpg", alt: "Seated studio fashion portrait in a tan jacket and brown set, on a green marble table.", source: "IMG_1671.JPG" }),
-  film({ id: "fashion-film-01", title: "Fashion Film 01", category: "Fashion", src: "/media/film-01.mp4", poster: "/media/poster-fashion-01.jpg", source: "tiktok_veronicaadane_7619269125835214100.mp4" }),
-  film({ id: "fashion-film-02", title: "Fashion Film 02", category: "Fashion", src: "/media/film-02.mp4", poster: "/media/poster-fashion-02.jpg", source: "tiktok_veronicaadane_7487886398289218871.mp4" }),
-  film({ id: "fashion-film-04", title: "Fashion Film 04", category: "Fashion", src: "/media/film-07.mp4", poster: "/media/poster-fashion-04.jpg", source: "tiktok_veronicaadane_7553183316820774155.mp4" }),
+  film({ id: "fashion-film-01", title: "Featured Commercial 04", category: "Commercials", src: "/media/film-01.mp4", poster: "/media/poster-fashion-01.jpg", source: "tiktok_veronicaadane_7619269125835214100.mp4" }),
+  film({ id: "fashion-film-02", title: "Lip-sync Film 01", category: "Lip-sync", src: "/media/film-02.mp4", poster: "/media/poster-fashion-02.jpg", source: "tiktok_veronicaadane_7487886398289218871.mp4" }),
+  film({ id: "fashion-film-04", title: "Featured Commercial 05", category: "Commercials", src: "/media/film-07.mp4", poster: "/media/poster-fashion-04.jpg", source: "tiktok_veronicaadane_7553183316820774155.mp4" }),
   film({ id: "hotel-01", title: "Featured Hotel Film", category: "Hotels", src: "/media/film-03.mp4", poster: "/media/poster-hotel.jpg", alt: "Film photographed in a hotel room.", source: "tiktok_veronicaadane_7490955584892603653.mp4" }),
-  film({ id: "film-presenter", title: "Featured Film 02", category: "Film", src: "/media/reel-02.mp4", poster: "/media/poster-presenter.jpg", alt: "Direct-to-camera film from the studio archive.", source: "IMG_0750.MP4" }),
-  film({ id: "film-tv", title: "Featured Film 01", category: "Film", src: "/media/reel-hero.mp4", poster: "/media/poster-tv.jpg", alt: "Television segment from the studio archive.", ratio: "landscape", source: "IMG_7765.MP4" }),
+  film({ id: "film-presenter", title: "Testimonial 02", category: "Testimonials", src: "/media/reel-02.mp4", poster: "/media/poster-presenter.jpg", alt: "Direct-to-camera testimonial.", source: "IMG_0750.MP4" }),
+  film({ id: "film-tv", title: "Testimonial 01", category: "Testimonials", src: "/media/reel-hero.mp4", poster: "/media/poster-tv.jpg", alt: "Television testimonial segment.", ratio: "landscape", source: "IMG_7765.MP4" }),
 ];
 
 /**
@@ -541,11 +543,11 @@ export type ReelItem = { id: string; src: string; poster: string; label: string 
 export const homeReel: ReelItem[] = [
   { id: "reel-plus", src: "/media/reel-plus.mp4", poster: "/media/reel-plus.jpg", label: "PLUS PRODUCTION film" },
   { id: "reel-4160", src: "/media/reel-4160.mp4", poster: "/media/reel-4160.jpg", label: "Portfolio film 02" },
-  { id: "reel-beauty-01", src: "/media/reel-beauty-01.mp4", poster: "/media/reel-beauty-01.jpg", label: "Portfolio film 03" },
+  { id: "reel-event-01", src: "/media/reel-event-01.mp4", poster: "/media/reel-event-01.jpg", label: "Portfolio film 03" },
   { id: "reel-tiktok-1", src: "/media/film-06.mp4", poster: "/media/poster-fashion-03.jpg", label: "Portfolio film 04" },
   { id: "reel-0960", src: "/media/reel-0960.mp4", poster: "/media/reel-0960.jpg", label: "Portfolio film 05" },
   { id: "reel-4657", src: "/media/reel-4657.mp4", poster: "/media/reel-4657.jpg", label: "Portfolio film 06" },
-  { id: "reel-tiktok-2", src: "/media/film-04.mp4", poster: "/media/poster-commercial-01.jpg", label: "Portfolio film 07" },
+  { id: "reel-fashion-01", src: "/media/reel-fashion-01.mp4", poster: "/media/reel-fashion-01.jpg", label: "Portfolio film 07" },
   { id: "reel-7814", src: "/media/reel-7814.mp4", poster: "/media/reel-7814.jpg", label: "Portfolio film 08" },
   { id: "reel-tiktok-3", src: "/media/film-05.mp4", poster: "/media/poster-commercial-02.jpg", label: "Portfolio film 09" },
 ];

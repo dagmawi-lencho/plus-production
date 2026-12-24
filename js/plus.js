@@ -108,9 +108,9 @@
     });
   }
 
-  const categories = ["All", "Fashion", "Beauty", "Events", "Commercials", "Hotels"];
+  const categories = ["All", "Fashion", "Beauty", "Events", "Commercials", "Lip-sync", "Testimonials", "Hotels"];
   const work = [
-    {id: "plus-film", title: "PLUS PRODUCTION Film", category: "Commercials", kind: "video", src: "public/media/reel-plus.mp4", poster: "public/media/reel-plus.jpg", alt: "PLUS PRODUCTION studio film.", description: "PLUS PRODUCTION studio film.", ratio: "story"},
+    {id: "plus-film", title: "PLUS PRODUCTION Film", category: "Testimonials", kind: "video", src: "public/media/reel-plus.mp4", poster: "public/media/reel-plus.jpg", alt: "PLUS PRODUCTION studio film.", description: "PLUS PRODUCTION studio film.", ratio: "story"},
     {id: "beauty-film-01", title: "Beauty Film 01", category: "Beauty", kind: "video", src: "public/media/reel-4160.mp4", poster: "public/media/reel-4160.jpg", alt: "Hair styling film.", description: "Hair styling film.", ratio: "story"},
     {id: "event-film-01", title: "Event Film 01", category: "Events", kind: "video", src: "public/media/reel-0686.mp4", poster: "public/media/reel-0686.jpg", alt: "Live band at a night event.", description: "Live band at a night event.", ratio: "story"},
     {id: "fashion-film-03", title: "Fashion Film 03", category: "Fashion", kind: "video", src: "public/media/film-06.mp4", poster: "public/media/poster-fashion-03.jpg", alt: "Studio fashion film.", description: "Studio fashion film.", ratio: "story"},
@@ -142,12 +142,12 @@
     {id: "fashion-06", title: "Featured Fashion 06", category: "Fashion", kind: "image", src: "public/media/fashion-06.jpg", alt: "Studio fashion portrait in an olive and rust knit set.", description: "Studio fashion portrait in an olive and rust knit set.", ratio: "portrait"},
     {id: "fashion-07", title: "Featured Fashion 07", category: "Fashion", kind: "image", src: "public/media/fashion-07.jpg", alt: "Studio fashion portrait in a yellow and sand striped dress.", description: "Studio fashion portrait in a yellow and sand striped dress.", ratio: "portrait"},
     {id: "fashion-08", title: "Featured Fashion 08", category: "Fashion", kind: "image", src: "public/media/fashion-08.jpg", alt: "Seated studio fashion portrait in a tan jacket and brown set, on a green marble table.", description: "Seated studio fashion portrait in a tan jacket and brown set, on a green marble table.", ratio: "portrait"},
-    {id: "fashion-film-01", title: "Fashion Film 01", category: "Fashion", kind: "video", src: "public/media/film-01.mp4", poster: "public/media/poster-fashion-01.jpg", alt: "Fashion film from the studio archive.", description: "Fashion film from the studio archive.", ratio: "story"},
-    {id: "fashion-film-02", title: "Fashion Film 02", category: "Fashion", kind: "video", src: "public/media/film-02.mp4", poster: "public/media/poster-fashion-02.jpg", alt: "Fashion film from the studio archive.", description: "Fashion film from the studio archive.", ratio: "story"},
-    {id: "fashion-film-04", title: "Fashion Film 04", category: "Fashion", kind: "video", src: "public/media/film-07.mp4", poster: "public/media/poster-fashion-04.jpg", alt: "Fashion film from the studio archive.", description: "Fashion film from the studio archive.", ratio: "story"},
+    {id: "fashion-film-01", title: "Featured Commercial 04", category: "Commercials", kind: "video", src: "public/media/film-01.mp4", poster: "public/media/poster-fashion-01.jpg", alt: "Commercials film from the studio archive.", description: "Commercials film from the studio archive.", ratio: "story"},
+    {id: "fashion-film-02", title: "Lip-sync Film 01", category: "Lip-sync", kind: "video", src: "public/media/film-02.mp4", poster: "public/media/poster-fashion-02.jpg", alt: "Lip-sync film from the studio archive.", description: "Lip-sync film from the studio archive.", ratio: "story"},
+    {id: "fashion-film-04", title: "Featured Commercial 05", category: "Commercials", kind: "video", src: "public/media/film-07.mp4", poster: "public/media/poster-fashion-04.jpg", alt: "Commercials film from the studio archive.", description: "Commercials film from the studio archive.", ratio: "story"},
     {id: "hotel-01", title: "Featured Hotel Film", category: "Hotels", kind: "video", src: "public/media/film-03.mp4", poster: "public/media/poster-hotel.jpg", alt: "Film photographed in a hotel room.", description: "Film photographed in a hotel room.", ratio: "story"},
-    {id: "film-presenter", title: "Featured Film 02", category: "Film", kind: "video", src: "public/media/reel-02.mp4", poster: "public/media/poster-presenter.jpg", alt: "Direct-to-camera film from the studio archive.", description: "Direct-to-camera film from the studio archive.", ratio: "story"},
-    {id: "film-tv", title: "Featured Film 01", category: "Film", kind: "video", src: "public/media/reel-hero.mp4", poster: "public/media/poster-tv.jpg", alt: "Television segment from the studio archive.", description: "Television segment from the studio archive.", ratio: "landscape"},
+    {id: "film-presenter", title: "Testimonial 02", category: "Testimonials", kind: "video", src: "public/media/reel-02.mp4", poster: "public/media/poster-presenter.jpg", alt: "Direct-to-camera testimonial.", description: "Direct-to-camera testimonial.", ratio: "story"},
+    {id: "film-tv", title: "Testimonial 01", category: "Testimonials", kind: "video", src: "public/media/reel-hero.mp4", poster: "public/media/poster-tv.jpg", alt: "Television testimonial segment.", description: "Television testimonial segment.", ratio: "landscape"},
   ];
 
   function portfolio() {
