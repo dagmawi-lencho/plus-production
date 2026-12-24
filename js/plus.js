@@ -83,6 +83,7 @@
                <li>Addis Ababa, Ethiopia</li>
                <li><a href="tel:+251973234567">+251 97 323 4567</a></li>
                <li><a href="https://wa.me/251973234567" target="_blank" rel="noreferrer">WhatsApp</a></li>
+              <li><a href="mailto:Dagiplus3@gmail.com">Dagiplus3@gmail.com</a></li>
              </ul>
            </div>
          </div>

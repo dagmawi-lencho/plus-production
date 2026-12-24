@@ -352,6 +352,12 @@ export function ContactSection() {
                 Message the studio
               </a>
             </li>
+            {site.email ? (
+              <li>
+                <span>Email</span>
+                <a href={`mailto:${site.email}`}>{site.email}</a>
+              </li>
+            ) : null}
           </ul>
         </div>
         <Suspense fallback={<p className="lede">Loading the inquiry form…</p>}>

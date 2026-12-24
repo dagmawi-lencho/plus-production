@@ -24,7 +24,7 @@ export const site = {
   /** Set when the live domain exists, e.g. "https://plusproduction.et" */
   url: "",
   /** Leave blank until a real address exists. Blank values are not shown. */
-  email: "",
+  email: "Dagiplus3@gmail.com",
   /** Leave blank until a real URL exists. Blank values are not shown. */
   website: "",
   socials: [
