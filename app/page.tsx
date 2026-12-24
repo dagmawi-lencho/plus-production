@@ -3,6 +3,7 @@ import { Hero } from "@/components/hero";
 import { Packages } from "@/components/packages";
 import {
   ContactSection,
+  Feedback,
   Leadership,
   Partners,
   Process,
@@ -29,7 +30,7 @@ export default function HomePage() {
                 <span>07</span> Packages
               </p>
               <h2>
-                Monthly
+                Our
                 <br />
                 packages.
               </h2>
@@ -40,13 +41,14 @@ export default function HomePage() {
           </div>
           <Packages />
           <p className="package-note">
-            Prices are monthly retainers in Ethiopian Birr. Every package follows the
+            Prices are in Ethiopian Birr. Every package follows the
             studio terms, including the payment schedule and revision policy.{" "}
             <Link href="/terms">Read the terms</Link>.
           </p>
         </div>
       </section>
       <Process />
+      <Feedback />
       <Partners />
       <ContactSection />
     </>

@@ -65,7 +65,6 @@ export function Hero() {
 
       <div className="hero-content wrap">
         <div className="hero-copy">
-          <p className="hero-place">{site.location}</p>
           <h1>
             <span className="line">
               <span>We create</span>

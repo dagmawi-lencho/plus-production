@@ -2,7 +2,14 @@
 
 import { FormEvent, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { getPackage, packages, services, site } from "@/lib/site";
+import {
+  getPackage,
+  packageGroups,
+  packageLabel,
+  packages,
+  services,
+  site,
+} from "@/lib/site";
 
 type Fields = {
   name: string;
@@ -93,7 +100,7 @@ export function InquiryForm() {
       `Phone: ${fields.phone.trim()}`,
       `Email: ${fields.email.trim()}`,
       `Service: ${service?.title ?? fields.service}`,
-      `Package: ${selected?.name ?? "Not decided yet"}`,
+      `Package: ${selected ? packageLabel(selected) : "Not decided yet"}`,
       `Budget: ${fields.budget.trim() || "—"}`,
       `Details: ${details}`,
     ].join("\n");
@@ -193,10 +200,16 @@ export function InquiryForm() {
             onChange={(event) => update("packageId", event.target.value)}
           >
             <option value="">Not decided yet</option>
-            {packages.map((item) => (
-              <option key={item.id} value={item.id}>
-                {item.name} — ETB {formatInline(item.price)}
-              </option>
+            {packageGroups.map((group) => (
+              <optgroup key={group.id} label={`${group.title} packages`}>
+                {packages
+                  .filter((item) => item.group === group.id)
+                  .map((item) => (
+                    <option key={item.id} value={item.id}>
+                      {item.name} — ETB {formatInline(item.price)}
+                    </option>
+                  ))}
+              </optgroup>
             ))}
           </select>
         </label>

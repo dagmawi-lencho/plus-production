@@ -4,7 +4,7 @@ import { ContactSection, TermsList } from "@/components/sections";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Start a project with PLUS PRODUCTION in Addis Ababa. Call +251 97 345 9123 or send an inquiry on WhatsApp.",
+    "Start a project with PLUS PRODUCTION in Addis Ababa. Call +251 97 323 4567 or send an inquiry on WhatsApp.",
   alternates: { canonical: "/contact" },
 };
 

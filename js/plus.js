@@ -13,8 +13,7 @@
 
   const logo = (size) => `
     <a class="logo ${size || ""}" href="index.html" aria-label="PLUS PRODUCTION, home">
-      <b>PLUS<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="6.75" y="0" width="2.5" height="16"/><rect x="0" y="6.75" width="16" height="2.5"/></svg></b>
-      <em><span>P</span><span>R</span><span>O</span><span>D</span><span>U</span><span>C</span><span>T</span><span>I</span><span>O</span><span>N</span></em>
+      <img src="${media(size === "lg" ? "public/media/logo.webp" : "public/media/logo-sm.webp")}" alt="" width="900" height="583">
     </a>`;
 
   const links = [
@@ -82,8 +81,8 @@
              <p class="foot-label">Contact</p>
              <ul class="foot-links">
                <li>Addis Ababa, Ethiopia</li>
-               <li><a href="tel:+251973459123">+251 97 345 9123</a></li>
-               <li><a href="https://wa.me/251973459123" target="_blank" rel="noreferrer">WhatsApp</a></li>
+               <li><a href="tel:+251973234567">+251 97 323 4567</a></li>
+               <li><a href="https://wa.me/251973234567" target="_blank" rel="noreferrer">WhatsApp</a></li>
              </ul>
            </div>
          </div>
@@ -109,34 +108,47 @@
     });
   }
 
-  const categories = ["All", "Commercials", "Fashion", "Restaurants", "Hotels", "Real Estate", "Music Videos", "Corporate Events"];
+  const categories = ["All", "Fashion", "Beauty", "Events", "Commercials", "Hotels"];
   const work = [
-    { id: "fashion-01", title: "Featured Fashion 01", category: "Fashion", kind: "image", src: "public/media/fashion-01.jpg", alt: "Studio fashion portrait in a black embroidered dress, long gloves, and a wide-brim hat.", description: "Studio fashion portrait.", ratio: "portrait" },
-    { id: "fashion-02", title: "Featured Fashion 02", category: "Fashion", kind: "image", src: "public/media/fashion-02.jpg", alt: "Studio fashion portrait with a gold headpiece and sheer black draping.", description: "Studio fashion portrait.", ratio: "portrait" },
-    { id: "fashion-03", title: "Featured Fashion 03", category: "Fashion", kind: "image", src: "public/media/fashion-03.jpg", alt: "Studio fashion portrait in a nude lace dress with ruffled sleeves.", description: "Studio fashion portrait.", ratio: "portrait" },
-    { id: "fashion-04", title: "Featured Fashion 04", category: "Fashion", kind: "image", src: "public/media/fashion-04.jpg", alt: "Profile studio fashion portrait in a nude lace dress.", description: "Studio fashion portrait.", ratio: "portrait" },
-    { id: "fashion-05", title: "Featured Fashion 05", category: "Fashion", kind: "image", src: "public/media/fashion-05.jpg", alt: "Studio fashion portrait in a black ruffled dress.", description: "Studio fashion portrait.", ratio: "portrait" },
-    { id: "fashion-06", title: "Featured Fashion 06", category: "Fashion", kind: "image", src: "public/media/fashion-06.jpg", alt: "Studio fashion portrait in an olive and rust knit set.", description: "Studio fashion portrait.", ratio: "portrait" },
-    { id: "fashion-07", title: "Featured Fashion 07", category: "Fashion", kind: "image", src: "public/media/fashion-07.jpg", alt: "Studio fashion portrait in a yellow and sand striped dress.", description: "Studio fashion portrait.", ratio: "portrait" },
-    { id: "fashion-08", title: "Featured Fashion 08", category: "Fashion", kind: "image", src: "public/media/fashion-08.jpg", alt: "Seated studio fashion portrait in a tan jacket and brown set.", description: "Studio fashion portrait.", ratio: "portrait" },
-    { id: "film-tv", title: "Featured Film 01", category: "Film", kind: "video", src: "public/media/reel-hero.mp4", poster: "public/media/poster-tv.jpg", alt: "Television segment from the studio archive.", description: "Television segment from the studio archive.", ratio: "landscape" },
-    { id: "film-presenter", title: "Featured Film 02", category: "Film", kind: "video", src: "public/media/reel-02.mp4", poster: "public/media/poster-presenter.jpg", alt: "Direct-to-camera film from the studio archive.", description: "Direct-to-camera film from the studio archive.", ratio: "story" },
-    { id: "commercial-01", title: "Featured Commercial 01", category: "Commercials", kind: "video", src: "public/media/film-04.mp4", poster: "public/media/poster-commercial-01.jpg", alt: "Product film from the studio archive.", description: "Product film from the studio archive.", ratio: "story" },
-    { id: "commercial-02", title: "Featured Commercial 02", category: "Commercials", kind: "video", src: "public/media/film-05.mp4", poster: "public/media/poster-commercial-02.jpg", alt: "Studio commercial from the archive.", description: "Studio commercial from the archive.", ratio: "story" },
-    { id: "hotel-01", title: "Featured Hotel Film", category: "Hotels", kind: "video", src: "public/media/film-03.mp4", poster: "public/media/poster-hotel.jpg", alt: "Film photographed in a hotel room.", description: "Film photographed in a hotel room.", ratio: "story" },
-    { id: "fashion-film-01", title: "Fashion Film 01", category: "Fashion", kind: "video", src: "public/media/film-01.mp4", poster: "public/media/poster-fashion-01.jpg", alt: "Fashion film from the studio archive.", description: "Fashion film from the studio archive.", ratio: "story" },
-    { id: "fashion-film-02", title: "Fashion Film 02", category: "Fashion", kind: "video", src: "public/media/film-02.mp4", poster: "public/media/poster-fashion-02.jpg", alt: "Fashion film from the studio archive.", description: "Fashion film from the studio archive.", ratio: "story" },
-    { id: "fashion-film-03", title: "Fashion Film 03", category: "Fashion", kind: "video", src: "public/media/film-06.mp4", poster: "public/media/poster-fashion-03.jpg", alt: "Studio fashion film.", description: "Studio fashion film.", ratio: "story" },
-    { id: "fashion-film-04", title: "Fashion Film 04", category: "Fashion", kind: "video", src: "public/media/film-07.mp4", poster: "public/media/poster-fashion-04.jpg", alt: "Fashion film from the studio archive.", description: "Fashion film from the studio archive.", ratio: "story" },
+    {id: "plus-film", title: "PLUS PRODUCTION Film", category: "Commercials", kind: "video", src: "public/media/reel-plus.mp4", poster: "public/media/reel-plus.jpg", alt: "PLUS PRODUCTION studio film.", description: "PLUS PRODUCTION studio film.", ratio: "story"},
+    {id: "beauty-film-01", title: "Beauty Film 01", category: "Beauty", kind: "video", src: "public/media/reel-4160.mp4", poster: "public/media/reel-4160.jpg", alt: "Hair styling film.", description: "Hair styling film.", ratio: "story"},
+    {id: "event-film-01", title: "Event Film 01", category: "Events", kind: "video", src: "public/media/reel-0686.mp4", poster: "public/media/reel-0686.jpg", alt: "Live band at a night event.", description: "Live band at a night event.", ratio: "story"},
+    {id: "fashion-film-03", title: "Fashion Film 03", category: "Fashion", kind: "video", src: "public/media/film-06.mp4", poster: "public/media/poster-fashion-03.jpg", alt: "Studio fashion film.", description: "Studio fashion film.", ratio: "story"},
+    {id: "commercial-03", title: "Featured Commercial 03", category: "Commercials", kind: "video", src: "public/media/reel-0960.mp4", poster: "public/media/reel-0960.jpg", alt: "Commercials film from the studio archive.", description: "Commercials film from the studio archive.", ratio: "story"},
+    {id: "event-film-02", title: "Event Film 02", category: "Events", kind: "video", src: "public/media/reel-4657.mp4", poster: "public/media/reel-4657.jpg", alt: "EMU Furniture event film.", description: "EMU Furniture event film.", ratio: "story"},
+    {id: "commercial-01", title: "Featured Commercial 01", category: "Commercials", kind: "video", src: "public/media/film-04.mp4", poster: "public/media/poster-commercial-01.jpg", alt: "Product film from the studio archive.", description: "Product film from the studio archive.", ratio: "story"},
+    {id: "fashion-film-05", title: "Fashion Film 05", category: "Fashion", kind: "video", src: "public/media/reel-7814.mp4", poster: "public/media/reel-7814.jpg", alt: "Traditional dress fashion film.", description: "Traditional dress fashion film.", ratio: "story"},
+    {id: "commercial-02", title: "Featured Commercial 02", category: "Commercials", kind: "video", src: "public/media/film-05.mp4", poster: "public/media/poster-commercial-02.jpg", alt: "Studio commercial from the archive.", description: "Studio commercial from the archive.", ratio: "story"},
+    {id: "beauty-film-02", title: "Beauty Film 02", category: "Beauty", kind: "video", src: "public/media/reel-beauty-01.mp4", poster: "public/media/reel-beauty-01.jpg", alt: "Makeup transformation film.", description: "Makeup transformation film.", ratio: "story"},
+    {id: "fashion-film-06", title: "Fashion Film 06", category: "Fashion", kind: "video", src: "public/media/reel-fashion-01.mp4", poster: "public/media/reel-fashion-01.jpg", alt: "Fashion film in a leopard print set.", description: "Fashion film in a leopard print set.", ratio: "story"},
+    {id: "event-film-03", title: "Event Film 03", category: "Events", kind: "video", src: "public/media/reel-event-02.mp4", poster: "public/media/reel-event-02.jpg", alt: "VIP opening recap at Tomi Fashion.", description: "VIP opening recap at Tomi Fashion.", ratio: "story"},
+    {id: "beauty-film-03", title: "Beauty Film 03", category: "Beauty", kind: "video", src: "public/media/reel-beauty-02.mp4", poster: "public/media/reel-beauty-02.jpg", alt: "Traditional beauty look film.", description: "Traditional beauty look film.", ratio: "story"},
+    {id: "fashion-film-07", title: "Fashion Film 07", category: "Fashion", kind: "video", src: "public/media/reel-fashion-02.mp4", poster: "public/media/reel-fashion-02.jpg", alt: "Fashion store film.", description: "Fashion store film.", ratio: "story"},
+    {id: "event-film-04", title: "Event Film 04", category: "Events", kind: "video", src: "public/media/reel-event-01.mp4", poster: "public/media/reel-event-01.jpg", alt: "Outdoor celebration film.", description: "Outdoor celebration film.", ratio: "story"},
+    {id: "beauty-film-04", title: "Beauty Film 04", category: "Beauty", kind: "video", src: "public/media/reel-beauty-03.mp4", poster: "public/media/reel-beauty-03.jpg", alt: "Bridal beauty film for Heni Afro Beauty.", description: "Bridal beauty film for Heni Afro Beauty.", ratio: "story"},
+    {id: "event-01", title: "Event Photo 01", category: "Events", kind: "image", src: "public/media/event-01.jpg", alt: "Guests arrive under red umbrellas at the EMU Furniture event.", description: "Guests arrive under red umbrellas at the EMU Furniture event.", ratio: "portrait"},
+    {id: "event-02", title: "Event Photo 02", category: "Events", kind: "image", src: "public/media/event-02.jpg", alt: "Host in traditional dress at the EMU Furniture backdrop.", description: "Host in traditional dress at the EMU Furniture backdrop.", ratio: "portrait"},
+    {id: "event-03", title: "Event Photo 03", category: "Events", kind: "image", src: "public/media/event-03.jpg", alt: "Arrival with red umbrellas at the EMU Furniture event.", description: "Arrival with red umbrellas at the EMU Furniture event.", ratio: "portrait"},
+    {id: "event-04", title: "Event Photo 04", category: "Events", kind: "image", src: "public/media/event-04.jpg", alt: "Speaker with a microphone at the EMU Furniture event.", description: "Speaker with a microphone at the EMU Furniture event.", ratio: "portrait"},
+    {id: "event-05", title: "Event Photo 05", category: "Events", kind: "image", src: "public/media/event-05.jpg", alt: "Guests at the EMU Furniture logo wall.", description: "Guests at the EMU Furniture logo wall.", ratio: "portrait"},
+    {id: "event-06", title: "Event Photo 06", category: "Events", kind: "image", src: "public/media/event-06.jpg", alt: "Guest in traditional dress on a showroom sofa.", description: "Guest in traditional dress on a showroom sofa.", ratio: "portrait"},
+    {id: "event-07", title: "Event Photo 07", category: "Events", kind: "image", src: "public/media/event-07.jpg", alt: "Guests celebrating at the EMU Furniture event.", description: "Guests celebrating at the EMU Furniture event.", ratio: "portrait"},
+    {id: "event-08", title: "Event Photo 08", category: "Events", kind: "image", src: "public/media/event-08.jpg", alt: "Camera crew covering the EMU Furniture event.", description: "Camera crew covering the EMU Furniture event.", ratio: "portrait"},
+    {id: "fashion-01", title: "Featured Fashion 01", category: "Fashion", kind: "image", src: "public/media/fashion-01.jpg", alt: "Studio fashion portrait in a black embroidered dress, long gloves, and a wide-brim hat.", description: "Studio fashion portrait in a black embroidered dress, long gloves, and a wide-brim hat.", ratio: "portrait"},
+    {id: "fashion-02", title: "Featured Fashion 02", category: "Fashion", kind: "image", src: "public/media/fashion-02.jpg", alt: "Studio fashion portrait with a gold headpiece and sheer black draping.", description: "Studio fashion portrait with a gold headpiece and sheer black draping.", ratio: "portrait"},
+    {id: "fashion-03", title: "Featured Fashion 03", category: "Fashion", kind: "image", src: "public/media/fashion-03.jpg", alt: "Studio fashion portrait in a nude lace dress with ruffled sleeves.", description: "Studio fashion portrait in a nude lace dress with ruffled sleeves.", ratio: "portrait"},
+    {id: "fashion-04", title: "Featured Fashion 04", category: "Fashion", kind: "image", src: "public/media/fashion-04.jpg", alt: "Profile studio fashion portrait in a nude lace dress.", description: "Profile studio fashion portrait in a nude lace dress.", ratio: "portrait"},
+    {id: "fashion-05", title: "Featured Fashion 05", category: "Fashion", kind: "image", src: "public/media/fashion-05.jpg", alt: "Studio fashion portrait in a black ruffled dress.", description: "Studio fashion portrait in a black ruffled dress.", ratio: "portrait"},
+    {id: "fashion-06", title: "Featured Fashion 06", category: "Fashion", kind: "image", src: "public/media/fashion-06.jpg", alt: "Studio fashion portrait in an olive and rust knit set.", description: "Studio fashion portrait in an olive and rust knit set.", ratio: "portrait"},
+    {id: "fashion-07", title: "Featured Fashion 07", category: "Fashion", kind: "image", src: "public/media/fashion-07.jpg", alt: "Studio fashion portrait in a yellow and sand striped dress.", description: "Studio fashion portrait in a yellow and sand striped dress.", ratio: "portrait"},
+    {id: "fashion-08", title: "Featured Fashion 08", category: "Fashion", kind: "image", src: "public/media/fashion-08.jpg", alt: "Seated studio fashion portrait in a tan jacket and brown set, on a green marble table.", description: "Seated studio fashion portrait in a tan jacket and brown set, on a green marble table.", ratio: "portrait"},
+    {id: "fashion-film-01", title: "Fashion Film 01", category: "Fashion", kind: "video", src: "public/media/film-01.mp4", poster: "public/media/poster-fashion-01.jpg", alt: "Fashion film from the studio archive.", description: "Fashion film from the studio archive.", ratio: "story"},
+    {id: "fashion-film-02", title: "Fashion Film 02", category: "Fashion", kind: "video", src: "public/media/film-02.mp4", poster: "public/media/poster-fashion-02.jpg", alt: "Fashion film from the studio archive.", description: "Fashion film from the studio archive.", ratio: "story"},
+    {id: "fashion-film-04", title: "Fashion Film 04", category: "Fashion", kind: "video", src: "public/media/film-07.mp4", poster: "public/media/poster-fashion-04.jpg", alt: "Fashion film from the studio archive.", description: "Fashion film from the studio archive.", ratio: "story"},
+    {id: "hotel-01", title: "Featured Hotel Film", category: "Hotels", kind: "video", src: "public/media/film-03.mp4", poster: "public/media/poster-hotel.jpg", alt: "Film photographed in a hotel room.", description: "Film photographed in a hotel room.", ratio: "story"},
+    {id: "film-presenter", title: "Featured Film 02", category: "Film", kind: "video", src: "public/media/reel-02.mp4", poster: "public/media/poster-presenter.jpg", alt: "Direct-to-camera film from the studio archive.", description: "Direct-to-camera film from the studio archive.", ratio: "story"},
+    {id: "film-tv", title: "Featured Film 01", category: "Film", kind: "video", src: "public/media/reel-hero.mp4", poster: "public/media/poster-tv.jpg", alt: "Television segment from the studio archive.", description: "Television segment from the studio archive.", ratio: "landscape"},
   ];
-
-  function spanFor(item, i) {
-    if (item.ratio === "story") return "span-4";
-    if (item.ratio === "landscape") return "span-8";
-    if (i % 5 === 0) return "span-7";
-    if (i % 5 === 1) return "span-5";
-    return "span-4";
-  }
 
   function portfolio() {
     const root = document.getElementById("archive");
@@ -157,12 +169,16 @@
       const list = filter === "All" ? work : work.filter((w) => w.category === filter);
       empty.hidden = list.length > 0;
       root.innerHTML = list
-        .map((item, i) => {
+        .map((item) => {
           const thumb = item.kind === "video" ? item.poster : item.src;
-          return `<li class="tile ${spanFor(item, i)}" id="${item.id}">
+          const play = item.kind === "video"
+            ? `<span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>`
+            : "";
+          return `<li class="tile" id="${item.id}">
             <button type="button" data-open="${item.id}">
-              <span class="frame ratio-${item.ratio}"><img src="${thumb}" alt=""></span>
-              <span class="caption"><span>${item.category}</span><span>${item.title}</span></span>
+              <span class="frame"><img src="${thumb}" alt="" loading="lazy" decoding="async">${play}
+                <span class="caption"><span>${item.category === "Film" ? "Archive" : item.category}</span><span>${item.title}</span></span>
+              </span>
               <span class="sr">Open ${item.title}</span>
             </button>
           </li>`;
@@ -253,7 +269,7 @@
         `Budget: ${(data.budget || "").trim() || "—"}`,
         `Details: ${data.details.trim().slice(0, 1500)}`,
       ].join("\n");
-      const href = `https://wa.me/251973459123?text=${encodeURIComponent(message)}`;
+      const href = `https://wa.me/251973234567?text=${encodeURIComponent(message)}`;
       const opened = window.open(href, "_blank", "noopener,noreferrer");
       const box = form.querySelector(".status");
       box.hidden = false;
@@ -270,6 +286,80 @@
         }
       };
     });
+  }
+
+  function reels() {
+    const root = document.getElementById("reels");
+    if (!root) return;
+    const videos = [...root.querySelectorAll("video")];
+    const icon = (on) =>
+      `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/>${
+        on
+          ? '<path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none"/>'
+          : '<path d="M17 9.5l5 5M22 9.5l-5 5" fill="none"/>'
+      }</svg>`;
+    const buttons = videos.map((video) => {
+      video.muted = true;
+      const label = video.getAttribute("aria-label");
+      const button = document.createElement("button");
+      button.type = "button";
+      button.setAttribute("aria-pressed", "false");
+      button.setAttribute("aria-label", `Play ${label} with sound`);
+      button.innerHTML = icon(false);
+      video.after(button);
+      return button;
+    });
+    buttons.forEach((button, index) => {
+      button.addEventListener("click", () => {
+        const turnOn = button.getAttribute("aria-pressed") !== "true";
+        videos.forEach((video, i) => {
+          const on = turnOn && i === index;
+          video.muted = !on;
+          if (on) video.play().catch(() => {});
+          const label = video.getAttribute("aria-label");
+          buttons[i].setAttribute("aria-pressed", String(on));
+          buttons[i].setAttribute("aria-label", on ? `Mute ${label}` : `Play ${label} with sound`);
+          buttons[i].innerHTML = icon(on);
+        });
+      });
+    });
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) entry.target.play().catch(() => {});
+          else entry.target.pause();
+        });
+      },
+      { threshold: 0.35 }
+    );
+    videos.forEach((video) => observer.observe(video));
+  }
+
+  // `image` is a square logo or profile picture. The circle stays empty until one is set.
+  const partners = [
+    { name: "TOMI FASHION", image: "public/media/partners/tomi-fashion.jpg" },
+    { name: "HENI AFRO BEAUTY", image: "public/media/partners/heni-afro-beauty.jpg" },
+    { name: "VERONICA ADANE", image: "public/media/partners/veronica-adane.jpg" },
+    { name: "ADONAY", image: "public/media/partners/adonay.jpg" },
+    { name: "HABIBA ABAS" },
+    { name: "EMU FURNITURE", image: "public/media/partners/emu-furniture.jpg" },
+    { name: "ZEIMA", image: "public/media/partners/zeima.jpg" },
+  ];
+
+  function partnerStrip() {
+    const root = document.getElementById("partners");
+    if (!root) return;
+    // Four copies: the animation moves half the strip, and each half must be wider than the screen.
+    const loop = [...partners, ...partners, ...partners, ...partners];
+    root.innerHTML = `<ul>${loop
+      .map(
+        (p, i) => `<li${i >= partners.length ? ' aria-hidden="true"' : ""}>
+          <span class="avatar">${p.image ? `<img src="${media(p.image)}" alt="">` : ""}</span>
+          <strong>${p.name}</strong>
+        </li>`
+      )
+      .join("")}</ul>`;
   }
 
   function githubMedia() {
@@ -292,5 +382,7 @@
   chrome();
   headerState();
   portfolio();
+  reels();
+  partnerStrip();
   form();
 })();

@@ -2,10 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { Suspense, type ReactNode } from "react";
 import { InquiryForm } from "@/components/inquiry-form";
+import { ReelGrid } from "@/components/reel-grid";
 import {
   aboutCopy,
   ceo,
-  featuredWork,
+  feedback,
   mission,
   partners,
   processSteps,
@@ -35,7 +36,6 @@ export function PageHeader({
 }
 
 export function WorkPreview() {
-  const pieces = featuredWork();
   return (
     <section className="section" id="work">
       <div className="wrap">
@@ -54,24 +54,7 @@ export function WorkPreview() {
             Explore our work
           </Link>
         </div>
-        <div className="work-grid">
-          {pieces.map((item) => (
-            <Link key={item.id} href={`/portfolio#${item.id}`} className="still">
-              <span className="still-frame">
-                <Image
-                  src={item.kind === "video" ? item.poster || item.src : item.src}
-                  alt={item.alt}
-                  fill
-                  sizes="(max-width: 800px) 100vw, 40vw"
-                />
-              </span>
-              <span className="still-meta">
-                <span>{item.category}</span>
-                <span>{item.title}</span>
-              </span>
-            </Link>
-          ))}
-        </div>
+        <ReelGrid />
       </div>
     </section>
   );
@@ -259,6 +242,32 @@ export function Process() {
   );
 }
 
+export function Feedback() {
+  return (
+    <section className="section" id="feedback">
+      <div className="wrap">
+        <p className="kicker">
+          <span>09</span> Feedback
+        </p>
+        <figure className="feedback">
+          <blockquote lang="am">
+            <p>{feedback.quote}</p>
+          </blockquote>
+          <figcaption>
+            <span className="feedback-avatar">
+              <Image src={feedback.image} alt="" fill sizes="64px" />
+            </span>
+            <span>
+              <strong>{feedback.name}</strong>
+              <em>{feedback.source}</em>
+            </span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  );
+}
+
 export function Partners() {
   return (
     <section className="section" id="partners">
@@ -266,20 +275,37 @@ export function Partners() {
         <div className="section-head">
           <div>
             <p className="kicker">
-              <span>09</span> Partners
+              <span>10</span> Partners
             </p>
             <h2>Our partners.</h2>
           </div>
         </div>
-        <ul className="partner-list">
-          {partners.map((name) => (
-            <li key={name}>{name}</li>
-          ))}
-        </ul>
+      </div>
+      <div className="wrap">
+        <div className="partner-marquee">
+          <ul className="partner-track">
+            {[...partnerLoop, ...partnerLoop].map((partner, index) => (
+              <li
+                key={`${partner.name}-${index}`}
+                aria-hidden={index >= partners.length ? true : undefined}
+              >
+                <span className="partner-avatar">
+                  {partner.image ? (
+                    <Image src={partner.image} alt="" fill sizes="132px" />
+                  ) : null}
+                </span>
+                <span className="partner-name">{partner.name}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );
 }
+
+/** Repeated so one copy is always wider than the screen, which keeps the loop seamless. */
+const partnerLoop = [...partners, ...partners];
 
 export function TermsList() {
   return (
@@ -297,7 +323,7 @@ export function ContactSection() {
       <div className="wrap contact-grid">
         <div>
           <p className="kicker">
-            <span>10</span> Contact
+            <span>11</span> Contact
           </p>
           <h2>
             Let&apos;s create

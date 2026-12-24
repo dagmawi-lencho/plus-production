@@ -76,8 +76,8 @@ export function PortfolioExplorer({ items, categories }: Props) {
         </p>
       ) : (
         <ul className="portfolio-grid">
-          {visible.map((item, index) => (
-            <li key={item.id} className={tileClass(index, item)} id={item.id}>
+          {visible.map((item) => (
+            <li key={item.id} className="tile" id={item.id}>
               <Tile item={item} finePointer={finePointer} onOpen={() => setActive(item)} />
             </li>
           ))}
@@ -129,14 +129,6 @@ export function PortfolioExplorer({ items, categories }: Props) {
   );
 }
 
-function tileClass(index: number, item: PortfolioItem) {
-  if (item.ratio === "story") return "tile span-4";
-  if (item.ratio === "landscape") return "tile span-8";
-  if (index % 5 === 0) return "tile span-7";
-  if (index % 5 === 1) return "tile span-5";
-  return "tile span-4";
-}
-
 function Tile({
   item,
   onOpen,
@@ -172,12 +164,12 @@ function Tile({
       onFocus={playPreview}
       onBlur={stopPreview}
     >
-      <span className={`tile-frame ratio-${item.ratio}`}>
+      <span className="tile-frame">
         <Image
           src={item.kind === "video" ? item.poster || item.src : item.src}
           alt=""
           fill
-          sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 34vw"
+          sizes="(max-width: 720px) 50vw, (max-width: 1100px) 33vw, 25vw"
         />
         {item.kind === "video" && item.poster ? (
           <video
@@ -190,10 +182,17 @@ function Tile({
             preload="none"
           />
         ) : null}
-      </span>
-      <span className="tile-meta">
-        <span>{item.category}</span>
-        <span>{item.title}</span>
+        {item.kind === "video" ? (
+          <span className="tile-play" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M8 5.5v13l10.5-6.5z" />
+            </svg>
+          </span>
+        ) : null}
+        <span className="tile-meta">
+          <span>{item.category === "Film" ? "Archive" : item.category}</span>
+          <span>{item.title}</span>
+        </span>
       </span>
       <span className="sr-only">Open {item.title}</span>
     </button>

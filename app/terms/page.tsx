@@ -20,7 +20,7 @@ export default function TermsPage() {
               conditions.
             </>
           }
-          lede="These terms apply to project work and monthly packages unless a written agreement says otherwise."
+          lede="These terms apply to project work and packages unless a written agreement says otherwise."
         />
         <TermsList />
       </div>
