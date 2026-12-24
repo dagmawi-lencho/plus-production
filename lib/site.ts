@@ -541,7 +541,7 @@ export type ReelItem = { id: string; src: string; poster: string; label: string 
 export const homeReel: ReelItem[] = [
   { id: "reel-plus", src: "/media/reel-plus.mp4", poster: "/media/reel-plus.jpg", label: "PLUS PRODUCTION film" },
   { id: "reel-4160", src: "/media/reel-4160.mp4", poster: "/media/reel-4160.jpg", label: "Portfolio film 02" },
-  { id: "reel-event-02", src: "/media/reel-event-02.mp4", poster: "/media/reel-event-02.jpg", label: "Portfolio film 03" },
+  { id: "reel-beauty-01", src: "/media/reel-beauty-01.mp4", poster: "/media/reel-beauty-01.jpg", label: "Portfolio film 03" },
   { id: "reel-tiktok-1", src: "/media/film-06.mp4", poster: "/media/poster-fashion-03.jpg", label: "Portfolio film 04" },
   { id: "reel-0960", src: "/media/reel-0960.mp4", poster: "/media/reel-0960.jpg", label: "Portfolio film 05" },
   { id: "reel-4657", src: "/media/reel-4657.mp4", poster: "/media/reel-4657.jpg", label: "Portfolio film 06" },
